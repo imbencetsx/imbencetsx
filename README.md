@@ -2,7 +2,7 @@
 
 # 🧊 Hi, I'm Bence
 
-Building projects small and big .
+Building projects small and big.
 
 ### 🥶 Contact
 
