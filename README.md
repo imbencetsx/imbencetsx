@@ -1,4 +1,4 @@
-![My picture](https://i.postimg.cc/9MQMx6FJ/cuh-8x.png)
+![My picture](https://i.postimg.cc/m2yrsZzF/cuhh3.png)
 
 # 👋 Hi, I'm Bence
 
