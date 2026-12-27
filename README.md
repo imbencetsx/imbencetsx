@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/m2yrsZzF/cuhh3.png" width="100%" alt="banner">
+<img src="https://i.postimg.cc/5NbxncPr/cuhh3-16x.png" width="100%" alt="banner">
 
 # 👋 Hi, I'm Bence
 
