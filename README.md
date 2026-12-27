@@ -1,3 +1,5 @@
+![My picture](https://i.postimg.cc/hPfm4dn8/cuh-24x.png)
+
 # 👋 Hi, I'm Bence
 
 I'm a student learning software development and building projects along the way.
